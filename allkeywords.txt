@@ -1,0 +1,552 @@
+﻿id	keyword	occurrences	total link strength
+1	"1,10 fenantroline"	1	6
+2	1-(2-pyridylazo)-2-naphthol	1	15
+3	"2,4-dinitrophenylhydrazine"	1	15
+4	2-aminothiazole organofunctionalized silica	1	13
+5	2-aminothiazole-modified silica gel	1	4
+6	2-dimensional gas-chromatography	1	14
+7	2-furaldehyde	1	0
+8	3-methyl-2-benzothiazolone hydrazone	1	14
+9	3d-printed	1	8
+10	3d-printing	1	15
+11	"5-amino-1,3,4-thiadiazole-2-thiol modified silica gel"	1	2
+12	8-anilinonaphthalene-1-sulfonic acid	1	11
+13	acetaldehyde	2	28
+14	acetone	1	13
+15	acid	2	19
+16	acid number	1	5
+17	acid-bonded silica	1	9
+18	acidity	1	5
+19	acids	1	10
+20	adsorption	9	100
+21	adsorption behavior	1	10
+22	adsorptive stripping voltammetry	1	15
+23	adulterant	1	14
+24	adulteration	7	59
+25	adulteration with methanol	1	3
+26	air	3	21
+27	air samples	1	15
+28	al	1	10
+29	alcohol	15	99
+30	alcohol automotive fuel	1	12
+31	alcohol fuel	1	13
+32	alcohol program	2	26
+33	alcoholic beverage	1	14
+34	alcoholic beverages	3	30
+35	aldehydes	2	13
+36	aldehydes and ketones in fuel ethanol	1	8
+37	aliphatic aldehydes	1	14
+38	alternative fuel	1	10
+39	amberlite xad-2	1	6
+40	amberlite xad-4	1	13
+41	ambient water samples	1	13
+42	amorphous silica	1	8
+43	amperometric alcohol biosensor	1	15
+44	amperometric determination	1	12
+45	analysis of dye	1	9
+46	analyte signal calculation	1	13
+47	anhydrous ethanol	1	8
+48	anions	1	3
+49	anodic stripping voltammetry	3	30
+50	anodic-stripping voltammetry	5	55
+51	ans	1	11
+52	ans fluorescence	1	11
+53	aqueous-solution	2	22
+54	aqueous-solutions	1	9
+55	arduino due	1	10
+56	artificial neural networks	1	5
+57	atomic absorption spectrometry	1	12
+58	atomic emission-spectrometry	2	14
+59	atomic-absorption spectrometry	2	9
+60	atomic-absorption-spectrometry	13	134
+61	atomization concept	1	6
+62	automated continuous measurement	1	15
+63	automotive fuel	1	15
+64	automotive fuel ethanol	1	12
+65	automotive gasoline	1	4
+66	barium sulfate	1	10
+67	batch injection analysis	1	10
+68	batch-injection analysis	1	14
+69	bdd	1	13
+70	beer	1	7
+71	behavior	2	19
+72	binary sampling	1	14
+73	bio-ethanol	1	3
+74	biodiesel	6	69
+75	bioethanol	8	68
+76	bioethanol dielectric properties	1	6
+77	bioethanol fuel	1	3
+78	biofuel	1	11
+79	biofuels	1	8
+80	biological samples	1	9
+81	biological-materials	1	6
+82	biosorbent	1	13
+83	biosorption	1	13
+84	bismuth-film electrode	1	15
+85	blends	3	30
+86	brazil	2	23
+87	cadmium	9	101
+88	cadmium determination	1	6
+89	calcium	1	15
+90	calibration	4	27
+91	calibration transfer	1	12
+92	cameras	1	15
+93	capillary electrophoresis	1	10
+94	capillary-electrophoresis	1	15
+95	carbohydrate oxidation	1	12
+96	carbon black	1	15
+97	carbon electrode	1	13
+98	carbon electrodes	1	13
+99	carbon nanotubes	2	26
+100	carbon paste electrode	2	17
+101	carbon-steel	1	7
+102	carbonyl-compounds	3	32
+103	carbonyls	1	8
+104	carboxylate	1	11
+105	carboxymethylcellulose	1	6
+106	carboxymethylcellulose cmch	1	13
+107	cartridges	1	8
+108	cations	1	13
+109	cavity perturbation methods	1	15
+110	cd	2	25
+111	cell	1	6
+112	cellulose	1	6
+113	cellulose chemically modified	1	9
+114	certified reference material	1	3
+115	chemical modification	1	12
+116	chemical modifier	2	16
+117	chemical-vapor-deposition	1	13
+118	chemically modified electrode	2	19
+119	chemometrics	2	19
+120	chloride	5	23
+121	chromatography	1	12
+122	chromatography paper	1	12
+123	chromotropic acid	1	10
+124	chromotropic-acid	1	14
+125	classification	2	27
+126	cobalt	2	22
+127	cobalt(ii)	1	13
+128	collision-reaction interface	1	10
+129	colorimetric	1	14
+130	colorimetric determination	1	14
+131	column	1	9
+132	column liquid chromatography	1	8
+133	combustion	1	10
+134	commercial gasoline	1	8
+135	complexes	1	14
+136	composite	1	12
+137	composition analysis	1	11
+138	compression	1	10
+139	conductance	1	7
+140	conductivity	2	14
+141	conductometric determination	2	12
+142	copolymers	1	10
+143	copper	18	205
+144	copper electrode	1	12
+145	copper ions	2	20
+146	corrosion	2	11
+147	corrosive character	1	13
+148	coulometric titration	1	5
+149	cr	1	12
+150	cu	2	24
+151	cu(ii)	1	12
+152	cu2+ contamination	1	11
+153	definition	1	6
+154	derivatives	1	10
+155	derivatization	1	8
+156	detect adulterations	1	14
+157	determination method	1	13
+158	determination of metals	1	12
+159	diazo reactive dyes	2	18
+160	dielectric-relaxation	1	15
+161	diesel	1	11
+162	diesel-engine	1	13
+163	diesel/biodiesel blends	1	15
+164	differential pulse stripping voltammetry	1	12
+165	differential pulse voltammetry	1	9
+166	diffusion scrubber	1	15
+167	digital images	2	29
+168	dilution	1	9
+169	dimethylglyoxime	1	9
+170	dinitrophenylhydrazones	1	8
+171	discrimination	1	12
+172	disposable electrodes	1	13
+173	dpksh	1	12
+174	dye marker	1	9
+175	edxrf	1	12
+176	electroanalysis	2	29
+177	electroanalytical method	2	18
+178	electrochemical detection	2	21
+179	electrochemical sensor	1	11
+180	electrode	4	45
+181	electrodes	1	8
+182	electrolytic conductivity	1	6
+183	electromagnetic-wave absorption	1	15
+184	electrooxidation	1	13
+185	electrophoresis	1	10
+186	electrothermal vaporization	1	13
+187	elemental analysis	1	6
+188	elemental trace analysis	1	12
+189	elements	1	9
+190	emission	1	6
+191	emission-spectrometry	1	9
+192	emissions	1	13
+193	emulsion	1	13
+194	energy	2	16
+195	energy dispersive x-ray fluorescence	1	14
+196	engine performance	1	10
+197	enrichment	2	19
+198	environmental applications	1	14
+199	equilibrium	1	13
+200	esters	1	6
+201	estuarine sediments	1	9
+202	ethanol	14	152
+203	ethanol combustion	1	12
+204	ethanol content	1	8
+205	ethanol fuel	28	294
+206	ethanol fuel sample	1	12
+207	ethanol fuel samples	2	28
+208	ethanol ph	1	6
+209	ethanol sensing	1	8
+210	ethanol-production	1	5
+211	ethyl acetate	1	10
+212	etv-icp-ms	2	26
+213	extraction	6	64
+214	faas	3	33
+215	fabrication	1	15
+216	facile synthesis	1	15
+217	fe	2	24
+218	fe (iii)-1-(2-piridylazo)-2-naphthol	1	15
+219	fermentation	1	5
+220	field determination	1	13
+221	films	1	13
+222	filter furnace atomic absorption spectrometry	1	6
+223	flame atomic absorption spectrometry	2	12
+224	flame atomic absorption spectroscopy	1	6
+225	flame ionization detection	1	15
+226	flame-aas	1	4
+227	flash point	1	6
+228	flow analysis	1	12
+229	flow system	2	23
+230	flow-injection	1	9
+231	flow-injection analysis	1	13
+232	fluoral p	1	10
+233	fluorescence spectrometric determination	1	9
+234	formaldehyde	3	27
+235	formic-acid	1	9
+236	free acidity	1	2
+237	ft-nir spectrometry	1	7
+238	ft-raman spectrometry	1	7
+239	ftir	1	6
+240	ftnir	1	6
+241	fuel	8	82
+242	fuel adulteration	1	13
+243	fuel alcohol	3	39
+244	fuel ethanol	20	181
+245	fuel qualification	1	15
+246	fuel-adulteration	1	11
+247	fuel-sensor	1	11
+248	fuels	1	9
+249	full factorial design	1	13
+250	functionalized resin	1	6
+251	gas chromatography	1	3
+252	gas sensors	1	15
+253	gas-chromatography	2	23
+254	gas-detection	1	15
+255	gasoline	10	104
+256	gel	1	12
+257	gel surface	1	13
+258	gf aas	1	10
+259	glass electrode	1	4
+260	glycerol	1	8
+261	gold electrodes	2	20
+262	gold microelectrode	1	13
+263	graphite filter	1	6
+264	graphite-furnace	1	12
+265	graphite-polyurethane composite electrode	1	8
+266	green chemistry	1	10
+267	green-sulfite reaction	1	14
+268	hand-held	1	15
+269	heavy metals	1	10
+270	heavy-metals	3	36
+271	hg	1	13
+272	high temperature torch integrated sample introduction system	1	13
+273	high-melting carbides	1	12
+274	high-performance liquid chromatography	1	15
+275	high-resolution continuum source electrothermal atomic absorption spectrometry	1	12
+276	high-temperature torch integrated sample introduction system (htisis)	1	8
+277	hmde	1	4
+278	hollow sphere	1	15
+279	humidity	1	4
+280	hydrated ethanol fuel	3	18
+281	hydrated ethyl alcohol fuel	4	54
+282	hydride generation	1	9
+283	hydrous ethanol fuel	1	6
+284	icp-ms	2	11
+285	icp-oes	1	13
+286	icp-qms	1	10
+287	identification	2	22
+288	iminodiacetic acid	1	9
+289	impedance	1	11
+290	impedance spectroscopy	2	19
+291	in situ analysis	1	3
+292	in-situ	1	8
+293	infrared spectrometry	1	15
+294	infrared-spectroscopy	3	41
+295	injection stripping voltammetry	1	13
+296	injection-analysis	1	12
+297	inorganic ions	1	10
+298	instrument	1	12
+299	interferences	5	46
+300	interlaboratory comparison	1	4
+301	internal standard calibration	1	6
+302	ion	1	12
+303	ion chromatography	1	3
+304	ions	14	161
+305	iridium	1	10
+306	iron	12	109
+307	iron(iii)	1	13
+308	isocratic elution	1	15
+309	isotherms of adsorption	1	10
+310	isotope dilution	1	13
+311	isotope dilution mass spectrometry	1	3
+312	kerosene	1	12
+313	kinetics	1	13
+314	lanthanide	1	15
+315	lead	11	131
+316	lead determination	2	16
+317	learning algorithms	1	6
+318	least-squares regression	1	13
+319	led-based photometer	1	7
+320	ligands	1	15
+321	light emitting diode	1	15
+322	linear discriminant analysis	2	27
+323	lines	1	12
+324	liquid chromatography	1	14
+325	liquid-chromatography	3	30
+326	lithium tantalate	1	2
+327	luminescence	1	15
+328	luminescent properties	1	15
+329	magnetic nanoparticle	1	14
+330	magnetic solid-phase microextraction	1	14
+331	marker	1	9
+332	mass	2	17
+333	mass-spectrometry	2	16
+334	mbth	1	14
+335	mechanism	1	12
+336	mechanisms	1	12
+337	mercury	4	47
+338	mercury film electrode	1	10
+339	mercury(ii)	1	13
+340	mesoporous materials	1	12
+341	metal	3	36
+342	metal-ions	16	159
+343	metal-organic framework	1	11
+344	metal-organic frameworks	1	15
+345	metallic contaminants	1	10
+346	metallic ions in ethanol	1	6
+347	metals	6	63
+348	metals determination	1	12
+349	methanol	4	54
+350	metrology	1	6
+351	microemulsion sample introduction	1	12
+352	microextraction	1	13
+353	microwave sensors	1	15
+354	mil-82	1	11
+355	mil-88b-nh2	1	11
+356	mixtures	2	26
+357	mn	1	10
+358	models	2	22
+359	modified and optimized glass electrode	1	6
+360	modified composite screen-printed electrode	1	10
+361	modified silica-gel	2	22
+362	modifier	2	26
+363	modifiers	1	10
+364	mof-76	1	15
+365	mofs	1	15
+366	molecular spectrophotometry	1	12
+367	monolayers	1	9
+368	monosegmentation	1	14
+369	moringa oleifera	1	13
+370	moringa oleifera seeds	1	13
+371	ms	1	10
+372	multicommuted flow analysis	1	7
+373	multivariate calibration	1	15
+374	multivariate design	1	13
+375	nafion	1	11
+376	natural adsorbent	1	13
+377	natural-waters	1	12
+378	nb2o5-sio2	1	13
+379	near infrared	1	15
+380	near-infrared spectroscopy	1	12
+381	nebulization	1	13
+382	ni	4	45
+383	nickel	7	75
+384	nir	1	12
+385	nir spectroscopy	1	14
+386	nisba-15	1	12
+387	nmr	1	3
+388	octane number	1	6
+389	oil	1	6
+390	on-line preconcentration	4	45
+391	on-site analysis	1	10
+392	optical-properties	1	15
+393	optimization	2	19
+394	organic-solvent mixtures	1	6
+395	organic-solvents	3	14
+396	organofunctionalized silica	2	20
+397	oxidase	1	15
+398	oxidation	1	13
+399	p-aminobenzoic groups	1	9
+400	paper-based sensing array	1	8
+401	parameters	1	5
+402	partial least squares - discriminant analysis	1	15
+403	partial least-squares	1	12
+404	pb	3	37
+405	permanent modifier	2	25
+406	permittivity measurements	1	15
+407	petrol	1	11
+408	petroleum	2	15
+409	ph	2	10
+410	ph indicators	1	6
+411	phase	2	24
+412	phase extraction disks	1	12
+413	phosphate	1	13
+414	photochemical vapor generation	1	9
+415	photometer	1	15
+416	photothermal spectrometry	1	6
+417	photothermal spectroscopy	1	2
+418	plant digests	1	12
+419	plasma	1	10
+420	plasma-mass spectrometry	3	23
+421	plasma-mass-spectrometry	3	23
+422	pls	1	7
+423	pls-analysis	1	11
+424	polarographic-determination	1	13
+425	polyatomic interference	1	10
+426	polydiacetylene	1	8
+427	potassium	1	7
+428	preconcentration	27	273
+429	preconcentration procedure	1	13
+430	prediction	2	21
+431	principal component analysis (pca)	1	8
+432	pulse amperometric detection	1	13
+433	quality	5	53
+434	quality control	2	13
+435	quality parameters	1	15
+436	quality-control	1	15
+437	quantification	4	40
+438	quantitative-analysis	1	15
+439	quinizarine	1	9
+440	raman spectroscopy	1	8
+441	raman-spectroscopy	1	6
+442	reduction	1	10
+443	reference value standards	1	6
+444	refractive index	1	14
+445	renewable energy	1	5
+446	residues	1	10
+447	resolution	1	13
+448	rgb matrices	1	14
+449	sample introduction	2	26
+450	samples	5	58
+451	screen-printed electrodes	1	15
+452	seawater	1	15
+453	sediments	2	15
+454	selection	1	12
+455	selenium	1	9
+456	sensing methanol	1	15
+457	sensitivity	1	15
+458	sensor	3	30
+459	separation	3	34
+460	sequential determination	1	12
+461	sequential injection analysis	1	14
+462	sia	1	12
+463	signal processing	1	13
+464	silica	2	22
+465	silica-gel	6	53
+466	silica-gel surface	2	23
+467	silsesquioxanes	1	10
+468	simultaneous determination	2	25
+469	sites	1	15
+470	slurries	2	16
+471	smartphone detection	1	8
+472	smartphone-device	1	14
+473	sodium	1	15
+474	sodium-borohydride	1	9
+475	solid paraffin-based carbon paste electrodes	1	12
+476	solid phase extraction	1	13
+477	solid phase spectrophotometric	1	10
+478	solid-phase extraction	3	28
+479	solvent blue 14	1	9
+480	solvent orange 7	1	9
+481	solvent yellow 124	1	9
+482	solvents	1	7
+483	sorption	6	72
+484	speciation	3	35
+485	spectra	2	20
+486	spectrometry	5	68
+487	spectrophotometric determination	4	45
+488	spectrophotometric titration	1	7
+489	spectrophotometry	2	17
+490	spectroscopy	3	31
+491	spirit drinks	1	8
+492	square wave stripping voltammetry	1	14
+493	square wave voltammetry	1	6
+494	square-wave adsorptive stripping voltammetry	1	15
+495	standardization	1	12
+496	storage stability	1	13
+497	stripping analysis	1	13
+498	stripping voltammetry	6	63
+499	successive projections algorithm	3	40
+500	sulfate	1	3
+501	sulfur	1	3
+502	sulphate determination	1	12
+503	supervised pattern recognition methods	1	15
+504	surface	1	12
+505	syringe pump	1	7
+506	system	1	13
+507	terbium complex	1	15
+508	tetramethylammonium hydroxide	2	24
+509	thermodynamic parameters	1	13
+510	thin-film electrodes	2	24
+511	tl	1	13
+512	tool	1	15
+513	total aldehyde determination	1	14
+514	total mercury	1	9
+515	trace	1	14
+516	trace analysis	1	13
+517	trace elements	2	26
+518	trace-elements	13	108
+519	trace-metals	3	36
+520	traces	1	9
+521	transition-metal ions	1	10
+522	tungsten	1	10
+523	turbidimetric determination	1	12
+524	tutorial	1	15
+525	ultrasound	1	5
+526	uncertainty	1	4
+527	uv absorption spectroscopy	1	11
+528	uv-vis detection	1	15
+529	validation	1	9
+530	vanadium	2	16
+531	variable selection	3	40
+532	vermicompost	1	13
+533	volatile congeners	1	15
+534	voltammetric determination	2	20
+535	voltammetric stripping analysis	1	10
+536	voltammetry	6	67
+537	waste	1	5
+538	water	12	102
+539	water mixtures	2	16
+540	water samples	1	10
+541	water-content	2	10
+542	water-ethanol solutions	1	2
+543	waters	1	10
+544	wavenumber selection	1	15
+545	webcam	1	15
+546	wine	1	7
+547	wines	1	8
+548	x-ray-fluorescence	2	27
+549	yellow 124	1	9
+550	zinc	9	87
+551	zn( ii)	1	14

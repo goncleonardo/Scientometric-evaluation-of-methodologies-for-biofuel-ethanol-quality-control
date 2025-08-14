@@ -1,0 +1,94 @@
+﻿label	replace by
+copyright	
+elsevier b v	
+elsevier bv	
+elsevier science	
+elsevier science bv	
+elsevier science inc	
+inc	
+john wiley & sons	
+ltd	
+wiley periodical	
+fuel ethanol	fuel ethanol
+ethanol fuel	fuel ethanol
+alcohol	fuel ethanol
+ethanol	fuel ethanol
+bioethanol 	fuel ethanol
+fuel alcohol	fuel ethanol
+hydrated fuel ethanol	fuel etanol
+hydrated ethanol fuel	fuel ethanol
+hydrated ethyl alcohol fuel	fuel ethanol
+ethanol fuel samples	fuel ethanol
+alcohol automotive fuel	fuel ethanol
+alcohol fuel	fuel ethanol
+automotive fuel ethanol	fuel ethanol
+bioethanol	fuel ethanol
+bio-ethanol	fuel ethanol
+gas-chromatography	gas-chromatography
+2-dimensional-gas chromatography	gas-chromatography
+gas chromatography	gas-chromatography
+liquid-chromatography	liquid-chromatography
+column liquid chromatography	liquid-chromatography
+high performance liquid chromatography	liquid-chromatography
+liquid chromatography	liquid-chromatography
+preconcentration	procedure preconcentration
+copper	copper
+copper ions	copper
+cu	copper
+cu(ii)	copper
+cu2+ contamination	copper
+atomic-absorption-spetrometry	atomic-absorption-spetrometry
+atomic absorption spectrometry	atomic-absorption-spetrometry
+filter furnace atomic absorption spectrometry	atomic-absorption-spetrometry
+flame atomic absorption spectrometry	atomic-absorption-spetrometry
+atomic-absorption spectrometry	atomic-absorption-spetrometry
+atomic-absorption-spectrometry	atomic-absorption-spetrometry
+mass-spectrometry	mass-spectrometry
+plasma-mass spectrometry	mass-spectrometry
+plasma-mass-spectrometry	mass spectrometry
+isotope dilution mass spectrometry	mass-spectrometry
+metals	metals
+metal-ions	metals
+inorganic ions	metals
+metallic ions in etanol	metals
+transition-metal ions	metals
+heavy-metals	metals
+metal	metals
+trace-metals	metals
+determination of metals	metals
+heavy metals	metals
+metal-organic framework	metals
+metal-organic frameworks	metals
+metallic contaminants	metals
+metals determination	metals
+water	water
+water mixtures	water
+water-content	water
+ambient water samples	water
+natural-waters	water
+seawater	water
+water samples	water
+water-ethanol solutions	water
+waters	water
+gasoline	gasoline
+automotive gasoline	gasoline
+commercial gasoline	gasoline
+cadmium	cadmium
+cd	cadmium
+cadmium determination	cadmium
+lead	lead
+pb	lead
+lead determination	lead
+zinc	zinc
+zn( ii)	zinc
+iron	iron
+iron(iii)	iron
+voltammetry	voltammetry
+voltammetric determination	voltammetry
+anodic-stripping voltammetry	anodic stripping voltammetry
+anodic stripping voltammetry	anodic stripping voltammetry
+voltammetric stripping analysis	stripping voltammetry
+stripping voltammetry	stripping voltammetry
+injection stripping voltammetry	stripping voltammetry
+nickel	nickel
+ni	nickel

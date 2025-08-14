@@ -1,0 +1,39 @@
+﻿id	keyword	occurrences	total link strength
+20	adsorption	9	40
+24	adulteration	7	15
+45	anodic stripping voltammetry	8	52
+53	atomic-absorption-spetrometry	19	97
+64	biodiesel	6	31
+76	cadmium	12	60
+78	calibration	4	19
+107	chloride	5	7
+128	copper	23	140
+160	electrode	4	25
+190	extraction	6	27
+216	fuel	8	37
+218	fuel ethanol	82	299
+228	gasoline	12	44
+266	interferences	5	15
+271	ions	14	86
+273	iron	13	64
+280	lead	16	94
+288	liquid-chromatography	5	16
+297	mass-spectrometry	6	29
+301	mercury	4	23
+306	metals	32	175
+307	methanol	4	11
+339	nickel	11	66
+346	on-line preconcentration	4	23
+384	procedure preconcentration	27	144
+386	quality	5	20
+390	quantification	4	22
+403	samples	5	30
+417	silica-gel	6	34
+435	sorption	6	36
+438	spectrometry	5	28
+439	spectrophotometric determination	4	12
+450	stripping voltammetry	7	42
+470	trace-elements	13	64
+484	voltammetry	7	27
+486	water	21	58
+493	zinc	10	52

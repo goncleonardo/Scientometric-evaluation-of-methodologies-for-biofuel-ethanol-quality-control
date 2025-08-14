@@ -1,0 +1,19 @@
+﻿id	cited reference	citations	total link strength
+563	"de andrade bruning i. m. r., 1982, b tec petrobras, v25, p217"	12	63
+593	"de oliveira mf, 2004, anal bioanal chem, v380, p135, doi 10.1007/s00216-004-2733-8"	13	50
+595	"de oliveira mf, 2009, energ fuel, v23, p4852, doi 10.1021/ef900493k"	15	43
+634	"dias nl, 1995, talanta, v42, p1625, doi 10.1016/0039-9140(95)01621-x"	12	53
+837	"gomes lad, 1998, j brazil chem soc, v9, p494"	19	97
+1174	"lessi p, 1996, anal chim acta, v327, p183, doi 10.1016/0003-2670(96)00074-8"	12	58
+1400	"moreira jc, 1985, anal chim acta, v176, p263, doi 10.1016/s0003-2670(00)81653-0"	11	40
+1415	"munoz raa, 2004, microchem j, v77, p157, doi 10.1016/j.microc.2004.02.010"	14	66
+1496	"oliveira ap, 2002, atom spectrosc, v23, p39"	12	64
+1505	"oliveira m.f., 2004, anal bioanal chem, v380, p135"	10	49
+1537	"padilha pm, 1999, quim anal, v18, p299"	20	88
+1717	"roldan ps, 2003, anal bioanal chem, v375, p574, doi 10.1007/s00216-002-1735-7"	12	75
+1757	"saint'pierre t, 2003, microchem j, v75, p59, doi 10.1016/s0026-265x(03)00054-7"	25	97
+1760	"saint'pierre td, 2005, spectrochim acta b, v60, p605, doi 10.1016/j.sab.2004.12.004"	16	49
+1762	"saint'pierre td, 2006, talanta, v68, p957, doi 10.1016/j.talanta.2005.06.047"	14	60
+1971	"takeuchi rm, 2009, microchim acta, v164, p101, doi 10.1007/s00604-008-0039-9"	11	46
+2001	"teixeira lsg, 2006, quim nova, v29, p741, doi 10.1590/s0100-40422006000400020"	11	37
+2170	"wheals ae, 1999, trends biotechnol, v17, p482, doi 10.1016/s0167-7799(99)01384-0"	11	47
